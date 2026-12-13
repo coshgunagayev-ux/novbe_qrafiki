@@ -7,10 +7,9 @@ on:
 
 jobs:
   build_windows:
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
-      - run: choco install unzip -y
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
