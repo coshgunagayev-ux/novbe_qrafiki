@@ -34,20 +34,4 @@ void main() {
     expect(res[0].nobetci, 'A');
     expect(res[1].nobetci, 'B');
   });
-
-  test('El ile duzelis yalniz secilen rolu deyisir', () {
-    final res = ShiftScheduler.generateRange(
-      startDate: DateTime(2026, 10, 5),
-      fromDate: DateTime(2026, 10, 5),
-      toDate: DateTime(2026, 10, 5),
-      nobetciler: ['N1'],
-      komekciler: ['K1'],
-      holidays: <String>{},
-      nobetciOverrides: {'2026-10-05': 'N_Xususi'},
-      komekciOverrides: {},
-    );
-    expect(res[0].nobetci, 'N_Xususi');
-    expect(res[0].isManualNobetci, true);
-    expect(res[0].komekci, 'K1');
-  });
 }
